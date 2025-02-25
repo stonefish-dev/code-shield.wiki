@@ -5,13 +5,13 @@ examples of what happens:
 
 ## Accessing Source Files
 
-- Without Stonefish Code Shield:
+- Without Stonefish:
 
   After installation, users will find the package code in, e.g.,
   `~/.local/lib/python3.12/site-packages/numpy`. (The path is different for
   different operation systems.)
 
-- When building with the _Stonefish Code Shield_, though, a source code like
+- When building with the _Stonefish_, though, a source code like
 
   ```
   ├── pyproject.toml
